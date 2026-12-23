@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "giveaway",
+  "version": "${version}",
+  "name": "Twitch Giveaway",
+  "description": "Twitch chat giveaways, 173 games and auctions. Press F8.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.giveaway.client.GiveawayClient"] },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.1.2", "java": ">=25", "fabric-api": "*" }
+}
